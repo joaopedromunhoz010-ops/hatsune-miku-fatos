@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    background-color: #e8ffff;
+    margin: 0;
+}
+
+header {
+    background-color: #39c5bb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+}
+
+h2 {
+    color: #39c5bb;
+}
+
+img {
+    width: 700px;
+}
+
+table {
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #39c5bb;
+    padding: 10px;
+}
+
+th {
+    background-color: #39c5bb;
+    color: white;
+}
+
+footer {
+    background-color: #39c5bb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
